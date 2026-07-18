@@ -1,0 +1,32 @@
+# Local data (download / preprocess instead)
+data/src/
+data/europarl*
+data/*.json
+
+# Caches and environments
+.venv/
+scripts/hf_cache/
+hf_cache/
+**/__pycache__/
+__pycache__/
+.DS_Store
+
+# Captured activations and run history (large)
+output/
+activations/
+surprisals/
+run_hist.json
+
+# Computed metrics, tables, and all plots
+results/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.npz
+*.npy
+
+# Local notes / archived drafts
+math_eval/
+archive/
+notes.md
